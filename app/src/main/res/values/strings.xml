@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Adaptive Brightness</string>
+    <string name="start">Adaptive brightness service started</string>
+    <string name="stop">Adaptive brightness service stopped</string>
+</resources>
